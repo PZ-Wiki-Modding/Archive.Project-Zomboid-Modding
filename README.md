@@ -60,3 +60,15 @@ Functions to read from and write to files. [Oldest upload source](https://discor
 # TIS Guides
 ## B42 unstable MP
 More information [here](https://pzwiki.net/wiki/TIS_Modding_Guides#Build_42_MP_unstable_release)
+
+# Mod permissions
+Official TIS mod permission images from the [Mod Permissions](https://theindiestone.com/forums/topic/103789-mod-permissions/) forum post. You can use the raw links to these:
+* `https://raw.githubusercontent.com/PZ-Wiki-Modding/Archive.Project-Zomboid-Modding/refs/heads/main/ModPermissions/FreeForAll.png`
+* `https://raw.githubusercontent.com/PZ-Wiki-Modding/Archive.Project-Zomboid-Modding/refs/heads/main/ModPermissions/CreditWhereItsDue.png`
+* `https://raw.githubusercontent.com/PZ-Wiki-Modding/Archive.Project-Zomboid-Modding/refs/heads/main/ModPermissions/AskForPermission.png`
+* `https://raw.githubusercontent.com/PZ-Wiki-Modding/Archive.Project-Zomboid-Modding/refs/heads/main/ModPermissions/OnLockdown.png`
+
+![](ModPermissions/FreeForAll.png)
+![](ModPermissions/CreditWhereItsDue.png)
+![](ModPermissions/AskForPermission.png)
+![](ModPermissions/OnLockdown.png)
