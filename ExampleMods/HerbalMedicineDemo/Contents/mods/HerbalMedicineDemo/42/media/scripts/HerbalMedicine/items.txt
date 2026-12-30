@@ -1,10 +1,5 @@
 module HerbalMedicine
 {
-    imports
-    {
-        Base
-    }
-
     item HerbalPainkillers
     {
         DisplayName = Herbal Painkillers,
