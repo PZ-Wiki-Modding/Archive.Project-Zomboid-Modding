@@ -1,0 +1,35 @@
+module HerbalMedicine
+{
+    imports
+    {
+        Base
+    }
+
+    item HerbalPainkillers
+    {
+        DisplayName = Herbal Painkillers,
+        DisplayCategory = FirstAid,
+        ItemType = base:drainable,
+        Tags = base:consumable,
+        Weight = 0.2,
+        Icon = PillsPainkiller,
+        UseDelta = 0.1,
+        UseWhileEquipped = false,
+        StaticModel = PillBottle,
+        WorldStaticModel = PillBottleGround,
+        OnEat = HerbalMedicine_TakePainkiller,
+    }
+
+    item PainkillingHerb
+    {
+        DisplayName = Painkilling Herb,
+        DisplayCategory = FirstAid,
+        ItemType = base:food,
+        EatType = EatSmall,
+        Weight = 0.1,
+        Icon = BlackSage,
+        HungerChange = -1.0,
+        WorldStaticModel = BlackSage,
+        OnEat = HerbalMedicine_EatPainkillingHerb,
+    }
+}
