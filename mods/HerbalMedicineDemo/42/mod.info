@@ -1,0 +1,5 @@
+name=Herbal Medicine Demo
+id=HerbalMedicineDemo
+author=Logovore
+modversion=1.0.0
+description=A small example for modders: a bottle of herbal painkillers and a herb you can eat, both with the game's own painkiller effect. New characters start with both and with a scratched arm, so you can try them right away.
