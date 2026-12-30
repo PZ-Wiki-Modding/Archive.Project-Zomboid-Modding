@@ -2,7 +2,6 @@ module HerbalMedicine
 {
     item HerbalPainkillers
     {
-        DisplayName = Herbal Painkillers,
         DisplayCategory = FirstAid,
         ItemType = base:drainable,
         Tags = base:consumable,
@@ -17,7 +16,6 @@ module HerbalMedicine
 
     item PainkillingHerb
     {
-        DisplayName = Painkilling Herb,
         DisplayCategory = FirstAid,
         ItemType = base:food,
         EatType = EatSmall,
